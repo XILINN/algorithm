@@ -58,6 +58,7 @@ public class Code01_01Knapsack {
 	// n个物品编号1~n，第i号物品的花费cost[i]、价值val[i]
 	// cost、val数组是全局变量，已经把数据读入了
 	public static int compute1() {
+		//dp[i][j] : 1 - i 物品自由选择， 容量不超过j的情况下的最大价值
 		int[][] dp = new int[n + 1][t + 1];
 		for (int i = 1; i <= n; i++) {
 			for (int j = 0; j <= t; j++) {
